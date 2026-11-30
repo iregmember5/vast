@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+vast-backend/googleScrpping/bucket_key.json
+*_key.json
+config.bat
+node_modules
